@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T02:41:33+00:00",
+  "generated_at": "2026-12-08T13:47:07+00:00",
   "indexes": [
     {
       "label": "TAIEX",
       "symbol": "^TWII",
-      "value": 38923.86,
-      "change": 37.58,
-      "pct": 0.1
+      "value": 38976.81,
+      "change": 90.53,
+      "pct": 0.23
     },
     {
       "label": "DJI",
@@ -37,9 +37,9 @@
       "change": -3.0,
       "pct": -1.2,
       "open": 235.0,
-      "high": 251.0,
+      "high": 252.5,
       "low": 235.0,
-      "volume": 290733,
+      "volume": 516797,
       "ma5": 269.4,
       "kline": [
         360.0,
@@ -68,19 +68,19 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 1
+        "dealer_net": -285
       }
     },
     {
       "symbol": "2330.TW",
-      "price": 2135.0,
-      "change": -5.0,
-      "pct": -0.23,
+      "price": 2130.0,
+      "change": -10.0,
+      "pct": -0.47,
       "open": 2125.0,
-      "high": 2140.0,
+      "high": 2150.0,
       "low": 2105.0,
-      "volume": 16364640,
-      "ma5": 2232.0,
+      "volume": 38474708,
+      "ma5": 2231.0,
       "kline": [
         2395.0,
         2340.0,
@@ -101,26 +101,26 @@
         2315.0,
         2260.0,
         2140.0,
-        2135.0
+        2130.0
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -3044172,
-        "dealer_net": 910810
+        "trust_net": -184421,
+        "dealer_net": 911035
       }
     },
     {
       "symbol": "00685L.TW",
-      "price": 7.97,
-      "change": -0.01,
-      "pct": -0.13,
+      "price": 8.0,
+      "change": 0.02,
+      "pct": 0.25,
       "open": 7.77,
-      "high": 8.05,
+      "high": 8.11,
       "low": 7.75,
-      "volume": 239081382,
-      "ma5": 8.62,
+      "volume": 415273385,
+      "ma5": 8.63,
       "kline": [
         10.54,
         10.05,
@@ -141,26 +141,26 @@
         9.35,
         8.84,
         7.98,
-        7.97
+        8.0
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -146677168
+        "dealer_net": -38971046
       }
     },
     {
       "symbol": "0050.TW",
-      "price": 91.25,
-      "change": -0.4,
-      "pct": -0.44,
+      "price": 91.3,
+      "change": -0.35,
+      "pct": -0.38,
       "open": 90.4,
-      "high": 91.7,
+      "high": 92.05,
       "low": 90.0,
-      "volume": 71763265,
-      "ma5": 95.16,
+      "volume": 124556952,
+      "ma5": 95.17,
       "kline": [
         103.2,
         100.95,
@@ -181,28 +181,27 @@
         99.2,
         96.4,
         91.65,
-        91.25
+        91.3
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 3100000,
-        "dealer_net": -35975302
+        "trust_net": 1600000,
+        "dealer_net": -32987184
       }
     },
     {
       "symbol": "0056.TW",
-      "price": 46.44,
-      "change": -1.78,
-      "pct": -3.69,
+      "price": 46.5,
+      "change": -0.07,
+      "pct": -0.15,
       "open": 45.82,
-      "high": 46.62,
+      "high": 46.8,
       "low": 45.75,
-      "volume": 18619771,
-      "ma5": 48.13,
+      "volume": 39630550,
+      "ma5": 47.66,
       "kline": [
-        52.3,
         53.15,
         52.35,
         53.0,
@@ -221,25 +220,26 @@
         48.02,
         48.99,
         48.22,
-        46.44
+        46.57,
+        46.5
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 1180000,
-        "dealer_net": -34276057
+        "trust_net": -11850000,
+        "dealer_net": -11999175
       }
     },
     {
       "symbol": "00631L.TW",
-      "price": 24.64,
-      "change": -0.06,
-      "pct": -0.24,
+      "price": 24.68,
+      "change": -0.02,
+      "pct": -0.08,
       "open": 24.07,
-      "high": 24.84,
+      "high": 25.04,
       "low": 24.01,
-      "volume": 213583556,
+      "volume": 366026423,
       "ma5": 26.74,
       "kline": [
         32.53,
@@ -261,26 +261,26 @@
         29.02,
         27.38,
         24.7,
-        24.64
+        24.68
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -64909523
+        "dealer_net": -22477352
       }
     },
     {
       "symbol": "00403A.TW",
-      "price": 7.87,
-      "change": 0.0,
-      "pct": 0.0,
+      "price": 7.92,
+      "change": 0.05,
+      "pct": 0.64,
       "open": 7.72,
-      "high": 7.92,
+      "high": 7.97,
       "low": 7.7,
-      "volume": 66200794,
-      "ma5": 8.24,
+      "volume": 113741334,
+      "ma5": 8.25,
       "kline": [
         9.19,
         8.75,
@@ -301,26 +301,26 @@
         8.71,
         8.43,
         7.87,
-        7.87
+        7.92
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 36477645
+        "dealer_net": -2036313
       }
     },
     {
       "symbol": "2454.TW",
-      "price": 3795.0,
-      "change": 70.0,
-      "pct": 1.88,
+      "price": 3775.0,
+      "change": 50.0,
+      "pct": 1.34,
       "open": 3705.0,
       "high": 3865.0,
       "low": 3660.0,
-      "volume": 4597637,
-      "ma5": 3858.0,
+      "volume": 8067212,
+      "ma5": 3854.0,
       "kline": [
         3990.0,
         3850.0,
@@ -341,26 +341,26 @@
         3995.0,
         3850.0,
         3725.0,
-        3795.0
+        3775.0
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -34500,
-        "dealer_net": -23014
+        "trust_net": 63536,
+        "dealer_net": 109894
       }
     },
     {
       "symbol": "00981A.TW",
-      "price": 21.3,
-      "change": 0.0,
-      "pct": 0.0,
+      "price": 21.42,
+      "change": 0.12,
+      "pct": 0.56,
       "open": 20.87,
-      "high": 21.51,
+      "high": 21.62,
       "low": 20.81,
-      "volume": 119630192,
-      "ma5": 22.56,
+      "volume": 219808683,
+      "ma5": 22.58,
       "kline": [
         25.33,
         24.02,
@@ -381,26 +381,26 @@
         24.15,
         23.13,
         21.3,
-        21.3
+        21.42
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -1592000,
-        "dealer_net": 54951857
+        "trust_net": 0,
+        "dealer_net": -10654886
       }
     },
     {
       "symbol": "00982A.TW",
-      "price": 16.26,
-      "change": 0.33,
-      "pct": 2.07,
+      "price": 16.39,
+      "change": 0.46,
+      "pct": 2.89,
       "open": 15.64,
-      "high": 16.38,
+      "high": 16.48,
       "low": 15.61,
-      "volume": 8709206,
-      "ma5": 16.89,
+      "volume": 21545805,
+      "ma5": 16.91,
       "kline": [
         18.65,
         18.04,
@@ -421,26 +421,26 @@
         18.0,
         17.26,
         15.93,
-        16.26
+        16.39
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -1574000,
-        "dealer_net": 226776
+        "trust_net": 0,
+        "dealer_net": -3290557
       }
     },
     {
       "symbol": "00988A.TW",
-      "price": 12.64,
-      "change": -0.25,
-      "pct": -1.94,
+      "price": 12.74,
+      "change": -0.15,
+      "pct": -1.16,
       "open": 12.55,
-      "high": 12.69,
+      "high": 12.75,
       "low": 12.5,
-      "volume": 3423071,
-      "ma5": 12.91,
+      "volume": 8888052,
+      "ma5": 12.93,
       "kline": [
         13.48,
         13.2,
@@ -461,26 +461,26 @@
         13.25,
         13.12,
         12.89,
-        12.64
+        12.74
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 1960000
+        "dealer_net": -1145000
       }
     },
     {
       "symbol": "0052.TW",
-      "price": 52.95,
-      "change": -0.05,
-      "pct": -0.09,
+      "price": 53.0,
+      "change": 0.0,
+      "pct": 0.0,
       "open": 52.3,
-      "high": 53.25,
+      "high": 53.55,
       "low": 52.2,
-      "volume": 10810675,
-      "ma5": 55.21,
+      "volume": 24910566,
+      "ma5": 55.22,
       "kline": [
         59.85,
         58.2,
@@ -501,26 +501,26 @@
         57.5,
         55.9,
         53.0,
-        52.95
+        53.0
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 0,
-        "dealer_net": 1425470
+        "trust_net": -320000,
+        "dealer_net": 960128
       }
     },
     {
       "symbol": "00830.TW",
-      "price": 66.4,
-      "change": -0.65,
-      "pct": -0.97,
+      "price": 66.95,
+      "change": -0.1,
+      "pct": -0.15,
       "open": 65.5,
-      "high": 66.6,
+      "high": 67.1,
       "low": 65.3,
-      "volume": 4566153,
-      "ma5": 68.73,
+      "volume": 8416653,
+      "ma5": 68.84,
       "kline": [
         75.25,
         74.5,
@@ -541,26 +541,26 @@
         70.9,
         69.45,
         67.05,
-        66.4
+        66.95
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 260896
+        "dealer_net": -2365214
       }
     },
     {
       "symbol": "00662.TW",
-      "price": 22.44,
-      "change": -0.16,
-      "pct": -0.71,
+      "price": 22.49,
+      "change": -0.11,
+      "pct": -0.49,
       "open": 22.44,
-      "high": 22.46,
+      "high": 22.55,
       "low": 22.3,
-      "volume": 7852809,
-      "ma5": 22.83,
+      "volume": 10916920,
+      "ma5": 22.84,
       "kline": [
         23.56,
         23.56,
@@ -581,26 +581,26 @@
         23.25,
         22.85,
         22.6,
-        22.44
+        22.49
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 0,
-        "dealer_net": -1513236
+        "trust_net": 57000,
+        "dealer_net": -200819
       }
     },
     {
       "symbol": "2449.TW",
-      "price": 176.0,
-      "change": -5.0,
-      "pct": -2.76,
+      "price": 176.5,
+      "change": -4.5,
+      "pct": -2.49,
       "open": 170.0,
-      "high": 177.5,
+      "high": 179.5,
       "low": 169.5,
-      "volume": 17637052,
-      "ma5": 192.3,
+      "volume": 27459395,
+      "ma5": 192.4,
       "kline": [
         231.0,
         214.0,
@@ -621,26 +621,26 @@
         209.0,
         201.0,
         181.0,
-        176.0
+        176.5
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 7000,
-        "dealer_net": -316534
+        "trust_net": 2586,
+        "dealer_net": 668818
       }
     },
     {
       "symbol": "3711.TW",
-      "price": 532.0,
-      "change": -10.0,
-      "pct": -1.85,
+      "price": 538.0,
+      "change": -4.0,
+      "pct": -0.74,
       "open": 524.0,
-      "high": 539.0,
+      "high": 541.0,
       "low": 520.0,
-      "volume": 9350601,
-      "ma5": 561.0,
+      "volume": 16637719,
+      "ma5": 562.2,
       "kline": [
         617.0,
         586.0,
@@ -661,47 +661,47 @@
         588.0,
         579.0,
         542.0,
-        532.0
+        538.0
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -197000,
-        "dealer_net": -148317
+        "trust_net": 1027797,
+        "dealer_net": 569205
       }
     },
     {
       "symbol": "02001L.TW",
-      "price": 75.0,
+      "price": 75.2,
       "change": 0.0,
       "pct": 0.0,
       "open": 71.7,
-      "high": 75.0,
+      "high": 76.0,
       "low": 71.25,
-      "volume": 99000,
+      "volume": 124000,
       "ma5": null,
       "kline": [
-        75.0
+        75.2
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -50000
+        "dealer_net": 22000
       }
     },
     {
       "symbol": "3653.TW",
-      "price": 4470.0,
-      "change": -120.0,
-      "pct": -2.61,
+      "price": 4880.0,
+      "change": 290.0,
+      "pct": 6.32,
       "open": 4315.0,
-      "high": 4540.0,
+      "high": 4900.0,
       "low": 4250.0,
-      "volume": 308883,
-      "ma5": 4946.0,
+      "volume": 709577,
+      "ma5": 5028.0,
       "kline": [
         6225.0,
         5605.0,
@@ -722,28 +722,27 @@
         5415.0,
         5100.0,
         4590.0,
-        4470.0
+        4880.0
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 551,
-        "dealer_net": 52099
+        "trust_net": -2,
+        "dealer_net": 15123
       }
     },
     {
       "symbol": "00909.TW",
-      "price": 28.84,
-      "change": -1.82,
-      "pct": -5.94,
+      "price": 29.02,
+      "change": -0.4,
+      "pct": -1.36,
       "open": 28.7,
-      "high": 28.9,
+      "high": 29.03,
       "low": 28.58,
-      "volume": 712853,
-      "ma5": 31.06,
+      "volume": 1355709,
+      "ma5": 30.69,
       "kline": [
-        36.99,
         37.12,
         37.02,
         36.3,
@@ -762,26 +761,27 @@
         31.77,
         32.6,
         30.66,
-        28.84
+        29.42,
+        29.02
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -418167
+        "dealer_net": -242292
       }
     },
     {
       "symbol": "00878.TW",
-      "price": 28.47,
-      "change": 0.09,
-      "pct": 0.32,
+      "price": 28.5,
+      "change": 0.12,
+      "pct": 0.42,
       "open": 28.34,
-      "high": 28.57,
+      "high": 28.63,
       "low": 28.16,
-      "volume": 15220543,
-      "ma5": 29.08,
+      "volume": 33676839,
+      "ma5": 29.09,
       "kline": [
         32.21,
         31.73,
@@ -802,26 +802,26 @@
         29.77,
         29.26,
         28.38,
-        28.47
+        28.5
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -39526110
+        "dealer_net": -17694231
       }
     },
     {
       "symbol": "00919.TW",
-      "price": 27.41,
-      "change": 0.22,
-      "pct": 0.81,
+      "price": 27.4,
+      "change": 0.21,
+      "pct": 0.77,
       "open": 27.09,
-      "high": 27.51,
+      "high": 27.56,
       "low": 27.02,
-      "volume": 39346375,
-      "ma5": 27.99,
+      "volume": 84982417,
+      "ma5": 27.98,
       "kline": [
         31.22,
         30.95,
@@ -842,14 +842,14 @@
         28.65,
         28.05,
         27.19,
-        27.41
+        27.4
       ],
       "currency": "TWD",
       "as_of": "2026-12-08",
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -112034409
+        "dealer_net": -47150513
       }
     }
   ],
@@ -925,6 +925,6 @@
       "as_of": "2026-12-07"
     }
   ],
-  "institutional_as_of": "20261207",
+  "institutional_as_of": "20261208",
   "margin_as_of": null
 }
