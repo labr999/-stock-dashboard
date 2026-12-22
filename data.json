@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:10:13+00:00",
+  "generated_at": "2026-12-22T15:09:46+00:00",
   "indexes": [
     {
       "label": "TAIEX",
@@ -11,23 +11,23 @@
     {
       "label": "DJI",
       "symbol": "^DJI",
-      "value": 49799.83,
-      "change": 225.2,
-      "pct": 0.45
+      "value": 49717.9,
+      "change": -81.93,
+      "pct": -0.16
     },
     {
       "label": "IXIC",
       "symbol": "^IXIC",
-      "value": 25017.28,
-      "change": 129.1,
-      "pct": 0.52
+      "value": 24672.76,
+      "change": -344.52,
+      "pct": -1.38
     },
     {
       "label": "SOX",
       "symbol": "^SOX",
-      "value": 10125.62,
-      "change": -68.79,
-      "pct": -0.67
+      "value": 9514.55,
+      "change": -611.07,
+      "pct": -6.03
     }
   ],
   "TW": [
@@ -68,7 +68,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 9909
+        "dealer_net": -1623
       }
     },
     {
@@ -107,8 +107,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 583365,
-        "dealer_net": 1972371
+        "trust_net": 343492,
+        "dealer_net": 744831
       }
     },
     {
@@ -148,7 +148,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 131575922
+        "dealer_net": -96709404
       }
     },
     {
@@ -187,8 +187,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 2200000,
-        "dealer_net": 47879818
+        "trust_net": 1620000,
+        "dealer_net": -13329001
       }
     },
     {
@@ -227,8 +227,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 175000,
-        "dealer_net": -7927329
+        "trust_net": 152000,
+        "dealer_net": -12415968
       }
     },
     {
@@ -267,8 +267,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 10121000,
-        "dealer_net": 97412433
+        "trust_net": 0,
+        "dealer_net": -19029423
       }
     },
     {
@@ -308,7 +308,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 13341779
+        "dealer_net": -14498616
       }
     },
     {
@@ -347,8 +347,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -90426,
-        "dealer_net": 333495
+        "trust_net": -357700,
+        "dealer_net": -11827
       }
     },
     {
@@ -388,7 +388,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 1774862
+        "dealer_net": -4704071
       }
     },
     {
@@ -428,7 +428,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -996316
+        "dealer_net": -2721565
       }
     },
     {
@@ -467,8 +467,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 600000,
-        "dealer_net": 420000
+        "trust_net": 500000,
+        "dealer_net": 521000
       }
     },
     {
@@ -508,7 +508,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 9208653
+        "dealer_net": -2883473
       }
     },
     {
@@ -548,7 +548,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 1805297
+        "dealer_net": 1475822
       }
     },
     {
@@ -588,7 +588,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -4691045
+        "dealer_net": -467424
       }
     },
     {
@@ -627,8 +627,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 5439426,
-        "dealer_net": 365763
+        "trust_net": 5268250,
+        "dealer_net": -33878
       }
     },
     {
@@ -667,8 +667,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -3598331,
-        "dealer_net": 315887
+        "trust_net": -2356380,
+        "dealer_net": 24246
       }
     },
     {
@@ -689,7 +689,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -131000
+        "dealer_net": 148000
       }
     },
     {
@@ -728,8 +728,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": 28042,
-        "dealer_net": -56216
+        "trust_net": -24540,
+        "dealer_net": -29954
       }
     },
     {
@@ -769,7 +769,7 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": -62140
+        "dealer_net": 155468
       }
     },
     {
@@ -808,8 +808,8 @@
       "as_of": "2026-12-22",
       "institutional": {
         "foreign_net": null,
-        "trust_net": -300000,
-        "dealer_net": -8694380
+        "trust_net": 0,
+        "dealer_net": -15056314
       }
     },
     {
@@ -849,23 +849,22 @@
       "institutional": {
         "foreign_net": null,
         "trust_net": 0,
-        "dealer_net": 5190537
+        "dealer_net": -5427917
       }
     }
   ],
   "US": [
     {
       "symbol": "NVDA",
-      "price": 141.44,
-      "change": 0.22,
-      "pct": 0.16,
-      "open": 145.02,
-      "high": 145.93,
-      "low": 140.19,
-      "volume": 235451500,
-      "ma5": 132.59,
+      "price": 135.72,
+      "change": -5.72,
+      "pct": -4.04,
+      "open": 134.91,
+      "high": 136.45,
+      "low": 133.89,
+      "volume": 61307790,
+      "ma5": 135.89,
       "kline": [
-        164.79,
         155.13,
         149.06,
         150.25,
@@ -884,23 +883,23 @@
         123.28,
         137.77,
         141.22,
-        141.44
+        141.44,
+        135.72
       ],
       "currency": "USD",
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     },
     {
       "symbol": "AAPL",
-      "price": 342.01,
-      "change": 4.25,
-      "pct": 1.26,
-      "open": 336.2,
-      "high": 342.59,
-      "low": 336.0,
-      "volume": 38697300,
-      "ma5": 332.55,
+      "price": 342.8,
+      "change": 0.79,
+      "pct": 0.23,
+      "open": 345.02,
+      "high": 345.6,
+      "low": 342.6,
+      "volume": 3997331,
+      "ma5": 335.57,
       "kline": [
-        349.08,
         354.07,
         355.58,
         358.54,
@@ -919,12 +918,13 @@
         326.57,
         328.73,
         337.76,
-        342.01
+        342.01,
+        342.8
       ],
       "currency": "USD",
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     }
   ],
-  "institutional_as_of": "20261221",
+  "institutional_as_of": "20261222",
   "margin_as_of": null
 }
